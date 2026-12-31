@@ -1,0 +1,26 @@
+{
+  "total": 116,
+  "items": [
+    {
+      "name": "C#",
+      "count": 55
+    },
+    {
+      "name": "TypeScript",
+      "count": 27
+    },
+    {
+      "name": "JavaScript",
+      "count": 18
+    },
+    {
+      "name": "Pascal",
+      "count": 8
+    },
+    {
+      "name": "Other",
+      "count": 8
+    }
+  ],
+  "updated": "2026-12-31"
+}

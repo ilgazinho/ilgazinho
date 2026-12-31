@@ -1,8 +1,11 @@
-<h1 align="center">Hi, I'm Muhammed Ilgaz 👋</h1>
+<div align="center">
 
-<p align="center">
-  <b>Full-Stack Developer & DevOps</b> — I build products end to end: backend, web, mobile, and the servers they run on.
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+  <img src="assets/banner-light.svg" alt="Muhammed Ilgaz — Full-Stack Developer & DevOps" width="100%" />
+</picture>
+
+</div>
 
 <p align="center">
   <a href="https://x.com/ilgazinho"><img src="https://img.shields.io/badge/-@ilgazinho-000000?style=flat&logo=x&logoColor=white" alt="X" /></a>
@@ -46,14 +49,17 @@
   <img src="https://img.shields.io/badge/MinIO-C72E49?style=flat&logo=minio&logoColor=white" alt="MinIO" />
 </p>
 
-### 📊 GitHub stats
+### 📊 GitHub activity
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ilgazinho&show_icons=true&hide_border=true&theme=transparent&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com?user=ilgazinho&hide_border=true&theme=transparent" alt="GitHub streak" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
+  <img src="assets/stats-light.svg" alt="GitHub activity: contributions, streaks and monthly chart" width="100%" />
+</picture>
 
-> Most of my work lives in private client repositories, so public activity shows only part of it.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg" />
+  <img src="assets/languages-light.svg" alt="Primary languages by repository" width="100%" />
+</picture>
 
 ---
 

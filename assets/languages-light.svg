@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="246" viewBox="0 0 840 246" role="img" aria-label="Primary languages by repository: C# 55, TypeScript 27, JavaScript 18, Pascal 8, Other 8">
+<title>Primary languages by repository: C# 55, TypeScript 27, JavaScript 18, Pascal 8, Other 8</title>
+<rect x="0.5" y="0.5" width="839" height="245" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+<text x="32" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1f2328">Primary languages</text>
+<text x="808" y="38" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12" fill="#59636e">by repository · 116 repos incl. private</text>
+<line x1="32" x2="808" y1="52" y2="52" stroke="#eaeef2"/>
+<text x="32" y="89" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328">C#</text>
+<rect x="150" y="76" width="540" height="16" rx="4" fill="#eaeef2"/>
+<rect x="150" y="76" width="540" height="16" rx="4" fill="#257de0" opacity="1"><title>C#: 55 repositories</title></rect>
+<text x="808" y="89" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328"><tspan font-weight="600">47%</tspan><tspan fill="#59636e">  55 repos</tspan></text>
+<text x="32" y="119" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328">TypeScript</text>
+<rect x="150" y="106" width="540" height="16" rx="4" fill="#eaeef2"/>
+<rect x="150" y="106" width="265.09090909090907" height="16" rx="4" fill="#257de0" opacity="1"><title>TypeScript: 27 repositories</title></rect>
+<text x="808" y="119" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328"><tspan font-weight="600">23%</tspan><tspan fill="#59636e">  27 repos</tspan></text>
+<text x="32" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328">JavaScript</text>
+<rect x="150" y="136" width="540" height="16" rx="4" fill="#eaeef2"/>
+<rect x="150" y="136" width="176.72727272727272" height="16" rx="4" fill="#257de0" opacity="1"><title>JavaScript: 18 repositories</title></rect>
+<text x="808" y="149" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328"><tspan font-weight="600">16%</tspan><tspan fill="#59636e">  18 repos</tspan></text>
+<text x="32" y="179" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328">Pascal</text>
+<rect x="150" y="166" width="540" height="16" rx="4" fill="#eaeef2"/>
+<rect x="150" y="166" width="78.54545454545455" height="16" rx="4" fill="#257de0" opacity="1"><title>Pascal: 8 repositories</title></rect>
+<text x="808" y="179" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328"><tspan font-weight="600">7%</tspan><tspan fill="#59636e">  8 repos</tspan></text>
+<text x="32" y="209" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328">Other</text>
+<rect x="150" y="196" width="540" height="16" rx="4" fill="#eaeef2"/>
+<rect x="150" y="196" width="78.54545454545455" height="16" rx="4" fill="#59636e" opacity="0.55"><title>Other: 8 repositories</title></rect>
+<text x="808" y="209" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328"><tspan font-weight="600">7%</tspan><tspan fill="#59636e">  8 repos</tspan></text>
+</svg>
