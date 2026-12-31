@@ -49,12 +49,7 @@
   <img src="https://img.shields.io/badge/MinIO-C72E49?style=flat&logo=minio&logoColor=white" alt="MinIO" />
 </p>
 
-### 📊 GitHub activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg" />
-  <img src="assets/stats-light.svg" alt="GitHub activity: contributions, streaks and monthly chart" width="100%" />
-</picture>
+### 📊 Languages
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg" />

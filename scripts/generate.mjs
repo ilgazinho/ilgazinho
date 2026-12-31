@@ -1,6 +1,7 @@
 // Generates the profile README cards (banner, stats, languages) as light + dark SVGs.
 // Usage:
-//   GITHUB_TOKEN=... node scripts/generate.mjs            -> banner + stats (+ languages from data/languages.json)
+//   GITHUB_TOKEN=... node scripts/generate.mjs            -> banner (+ languages from data/languages.json)
+//   add --stats to also render the activity card (not shown in the README)
 //   GITHUB_TOKEN=... node scripts/generate.mjs --langs    -> also refresh data/languages.json (needs a token that can see private repos)
 import { writeFileSync, readFileSync, mkdirSync, existsSync } from "node:fs";
 
@@ -186,8 +187,8 @@ const write = (name, svg) => writeFileSync(new URL(name, OUT), svg + "\n");
 
 for (const [mode, t] of Object.entries(THEMES)) write(`banner-${mode}.svg`, banner(t));
 
-const stats = await fetchStats();
-for (const [mode, t] of Object.entries(THEMES)) write(`stats-${mode}.svg`, statsCard(t, stats));
+const stats = process.argv.includes("--stats") ? await fetchStats() : null;
+if (stats) for (const [mode, t] of Object.entries(THEMES)) write(`stats-${mode}.svg`, statsCard(t, stats));
 
 if (process.argv.includes("--langs")) {
   mkdirSync(new URL("../data/", import.meta.url), { recursive: true });
@@ -197,4 +198,4 @@ if (existsSync(DATA)) {
   const L = JSON.parse(readFileSync(DATA, "utf8"));
   for (const [mode, t] of Object.entries(THEMES)) write(`languages-${mode}.svg`, langCard(t, L));
 }
-console.log(JSON.stringify({ ...stats, months: stats.months.map((m) => `${m.key}:${m.value}`).join(" ") }));
+if (stats) console.log(JSON.stringify({ ...stats, months: stats.months.map((m) => `${m.key}:${m.value}`).join(" ") }));
