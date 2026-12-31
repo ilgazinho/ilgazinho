@@ -17,7 +17,7 @@
 
 ### 🧭 What I do
 
-- 🏢 **Business software**: ERP, B2B portals, CRM, e-invoicing / e-archive (e-Fatura, e-Arşiv) and integration services
+- 🏢 **Business software**: ERP, B2B portals, CRM, the full e-transformation suite for Türkiye (e-Fatura, e-Arşiv, e-İrsaliye, e-Bilet and more) and integration services
 - 🌐 **Web apps** with Next.js & React, typed end to end with TypeScript
 - 📱 **Mobile apps** with React Native & Expo
 - ⚙️ **Backend APIs** on .NET 8/9: EF Core, PostgreSQL, Hangfire background jobs, Serilog
@@ -65,7 +65,7 @@
 
 Merhaba, ben **Muhammed Ilgaz**. Ürünleri uçtan uca geliştiriyorum: backend, web, mobil ve hepsinin çalıştığı sunucular.
 
-- 🏢 **Kurumsal yazılım**: ERP, B2B portalları, CRM, e-Fatura / e-Arşiv ve entegrasyon servisleri
+- 🏢 **Kurumsal yazılım**: ERP, B2B portalları, CRM, tüm e-Dönüşüm çözümleri (e-Fatura, e-Arşiv, e-İrsaliye, e-Bilet ve diğerleri) ve entegrasyon servisleri
 - 🌐 Next.js & React ile **web uygulamaları**
 - 📱 React Native & Expo ile **mobil uygulamalar**
 - ⚙️ .NET 8/9 ile **backend API'ler**: EF Core, PostgreSQL, Hangfire, Serilog
